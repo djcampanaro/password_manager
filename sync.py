@@ -1,7 +1,7 @@
 import json
 
 def sync_data():
-
+    """Sync data between two sources"""
     try:
         with open("data_laptop.json", "r") as data_file:
             data = json.load(data_file)
